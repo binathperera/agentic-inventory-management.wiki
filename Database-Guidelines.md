@@ -1,6 +1,6 @@
 * All database entities and attributes have singular naming and snake case
-  e.g 'user' instead of 'users'
-    'customer_id' in collection 'customer'
+  e.g Use 'user' instead of 'users'. 
+    Use 'customer_id' in collection 'customer' instead of customerId etc.
 
 * The schema for each and every version should be recorded
 ***
