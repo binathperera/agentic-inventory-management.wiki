@@ -30,12 +30,8 @@
     timezone,
     currency,
     date_format
-  },
-  domain: {
-    subdomain,
-    custom_domain,
-    ssl_enabled
-  },features: {
+  }
+  ,features: {
     inventory_module,
     reporting_module,
     supplier_management,
@@ -44,7 +40,7 @@
 
 * tenant_usage - (tenant_id, created_at), cost, schema_version
 * audit_log - (log_id),tenant_id,action,created_at,schema_version
-* tenant- (tenant_id), name, created_at, updated_at, schema_version
+* tenant- (tenant_id), name, sub_domain, created_at, updated_at, schema_version
 * product - (tenant_id, product_id), name, latest_batch_no, remaining_qty, latest_unit_price, created_at, updated_at, schema_version 
 * product_batch - (tenant_id, product_id, invoice_no), batch_no, qty, unit_cost, unit_price, exp, created_at, updated_at, schema_version
 * invoice - (tenant_id, invoice_no, supplier_id), date, created_at, updated_at, schema_version
