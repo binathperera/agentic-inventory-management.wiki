@@ -3,6 +3,9 @@
     Use 'customer_id' in collection 'customer' instead of customerId etc.
 
 * The schema for each and every version should be recorded
+
+* Tenant usage will be tracked based on network consumption and data storage.
+
 ***
 
 **Schema Version 1.0**
@@ -38,8 +41,8 @@
     advanced_pricing
   }, updated_at,created_at,schema_version
 
-* tenant_usage - (tenant_id, created_at), cost, schema_version
-* audit_log - (log_id),tenant_id,action,created_at,schema_version
+* audit_log - (log_id), tenant_id, user_id, username, entity_type,action_type,description,new_values, status,ip_address, user_agent, request_path, request_method,timestamp, schema_version
+
 * tenant- (tenant_id), name, sub_domain, created_at, updated_at, schema_version
 * product - (tenant_id, product_id), name, latest_batch_no, remaining_qty, latest_unit_price, created_at, updated_at, schema_version 
 * product_batch - (tenant_id, product_id, invoice_no), batch_no, qty, unit_cost, unit_price, exp, created_at, updated_at, schema_version
